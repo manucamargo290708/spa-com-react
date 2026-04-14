@@ -1,0 +1,25 @@
+.contatoPage {
+    border-top: 6px solid #509362;
+}
+
+.containerBotao {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.botaoFormulario {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #428f42; 
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 16px;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.botaoFormulario:hover {
+    background-color: #117916; 
+    transform: scale(1.05); 
+}

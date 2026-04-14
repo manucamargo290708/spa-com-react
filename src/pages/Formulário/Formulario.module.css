@@ -1,0 +1,107 @@
+/* Centraliza o formulário na página */
+.tudo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #fdf5e6; /* Um tom de fundo suave */
+  padding: 20px;
+  font-family: sans-serif;
+}
+
+/* Container do formulário */
+.formulario {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  max-width: 450px;
+  width: 100%;
+}
+
+/* Estilização da imagem/logo */
+.formulario img {
+  display: block;
+  margin: 0 auto 20px;
+  max-width: 150px;
+}
+
+.formulario h1 {
+  color: #5a2d0c;
+  margin-bottom: 10px;
+  text-align: center;
+  font-size: 24px;
+}
+
+.formulario p {
+  margin-bottom: 20px;
+  color: #0c7729;
+  text-align: center;
+  font-size: 14px;
+}
+
+/* Labels e Campos */
+form label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+  color: #e9ffef;
+}
+
+form input,
+form select,
+form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 2px solid #9bd9b1;
+  border-radius: 8px;
+  font-size: 14px;
+  background: #fffaf6;
+  box-sizing: border-box; /* Garante que o padding não aumente a largura */
+}
+
+/* Ajuste específico para Radio e Checkbox */
+form input[type="radio"],
+form input[type="checkbox"] {
+  width: auto;
+  margin-right: 8px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+/* Coloca o texto do lado do rádio/checkbox na mesma linha */
+form label[for="sim"], 
+form label[for="nao"],
+form label[for="material"],
+form label[for="pergunta"] {
+  display: inline-block;
+  margin-top: 5px;
+  margin-right: 15px;
+  font-weight: normal;
+}
+
+/* Botão de Envio */
+button {
+  margin-top: 25px;
+  width: 100%;
+  padding: 12px;
+  background: #53be55;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #237a27; /* Verde ao passar o mouse como você definiu */
+}
+
+/* Textarea redimensionável apenas verticalmente */
+form textarea {
+  resize: vertical;
+  min-height: 80px;
+}

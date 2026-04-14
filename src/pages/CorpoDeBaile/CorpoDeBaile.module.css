@@ -1,0 +1,21 @@
+.corpoDeBailePage {
+    border-top: 6px solid #509362;
+}
+
+.corpoDeBailePage li {
+    text-align:left;
+    margin-bottom: 20px;
+}
+
+.imageContainer {
+    display: flex;
+    justify-content: center;
+    margin: 30px 0;
+}
+.imageContainer img {
+    border-radius: 10px;
+}
+
+footer {
+    background-color: #509362;
+}

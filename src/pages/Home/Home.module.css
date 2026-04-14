@@ -1,0 +1,22 @@
+.homePage {
+    border-top: 6px solid #509362;
+}
+
+.title {
+    color: #166534;
+}
+
+.ServicoPage{
+    background-color: #2d5e32;
+    border-radius: 10px;
+    height: 60%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin: 30px;
+    border-top: 5px solid #9bd9b1;
+}
+.ServicoPage p {
+    margin: 0;
+}
